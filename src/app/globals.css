@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #fbf7f2;
+  --foreground: #3a2e2a;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-ink font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-serif;
+  }
+
+  /* Respect users who prefer less motion. */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-rose-gold px-6 py-3
+      text-sm font-medium text-white shadow-soft transition
+      hover:bg-pink-deep focus:outline-none focus-visible:ring-2
+      focus-visible:ring-rose-gold focus-visible:ring-offset-2
+      disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-full border border-rose-gold
+      px-6 py-3 text-sm font-medium text-rose-gold transition
+      hover:bg-rose-gold hover:text-white focus:outline-none
+      focus-visible:ring-2 focus-visible:ring-rose-gold focus-visible:ring-offset-2;
+  }
+
+  .section-title {
+    @apply text-center text-3xl font-semibold tracking-tight text-ink sm:text-4xl;
+  }
+}
