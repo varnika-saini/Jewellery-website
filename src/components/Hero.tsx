@@ -29,8 +29,8 @@ export default function Hero() {
 
         <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-3xl shadow-soft">
           <Image
-            src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=70"
-            alt="Handmade rose gold jewellery collection"
+            src="/image/image14.jpg"
+            alt="Handmade blush-pink floral statement earrings by Fioree"
             fill
             sizes="(max-width: 1024px) 90vw, 450px"
             className="object-cover"

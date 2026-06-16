@@ -10,8 +10,8 @@ export default function manifest(): MetadataRoute.Manifest {
       "Premium handmade jewellery in soft pink and rose gold. Crafted with love.",
     start_url: "/",
     display: "standalone",
-    background_color: "#FBF7F2",
-    theme_color: "#B76E79",
+    background_color: "#FAF8FD",
+    theme_color: "#7C6BB0",
     icons: [
       {
         src: "/icon-192.png",

@@ -30,8 +30,8 @@ export default function AboutPage() {
       <section className="container-page grid items-center gap-10 py-16 lg:grid-cols-2">
         <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-soft">
           <Image
-            src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=70"
-            alt="Handmade jewellery being crafted"
+            src="/image/image10.jpg"
+            alt="Handmade Fioree floral earrings on a branded card"
             fill
             sizes="(max-width: 1024px) 90vw, 50vw"
             className="object-cover"

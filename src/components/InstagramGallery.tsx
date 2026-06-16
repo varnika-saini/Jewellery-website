@@ -1,22 +1,22 @@
 import Image from "next/image";
 
-// Instagram-style gallery. Replace these image URLs with links to your own
-// photos (or files in /public/products/) and point the heading link at your
-// real Instagram profile.
+// Instagram-style gallery. Swap these for any photos in /public/image/ and
+// point the links at your real Instagram profile.
+const INSTAGRAM_URL = "https://instagram.com/fioree_jewellery";
 const photos = [
-  "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=500&q=60",
-  "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=500&q=60",
-  "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=500&q=60",
-  "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=500&q=60",
-  "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=500&q=60",
-  "https://images.unsplash.com/photo-1620656798579-1984d9e87df7?auto=format&fit=crop&w=500&q=60",
+  "/image/image9.jpg",
+  "/image/image7.jpg",
+  "/image/image2.jpg",
+  "/image/image13.jpg",
+  "/image/image5.jpg",
+  "/image/image15.jpg",
 ];
 
 export default function InstagramGallery() {
   return (
     <section className="container-page py-14 sm:py-20">
       <div className="mb-10 text-center">
-        <h2 className="section-title">Follow us @fioree</h2>
+        <h2 className="section-title">Follow us @fioree_jewellery</h2>
         <p className="mx-auto mt-3 max-w-xl text-muted">
           Tag us in your photos for a chance to be featured.
         </p>
@@ -26,7 +26,7 @@ export default function InstagramGallery() {
         {photos.map((src, i) => (
           <a
             key={src}
-            href="https://instagram.com"
+            href={INSTAGRAM_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="group relative aspect-square overflow-hidden rounded-xl bg-blush"

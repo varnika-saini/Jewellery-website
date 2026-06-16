@@ -59,7 +59,7 @@ export const metadata: Metadata = {
 
 // Colors the mobile browser's address bar to match the brand.
 export const viewport: Viewport = {
-  themeColor: "#B76E79",
+  themeColor: "#7C6BB0",
 };
 
 export default function RootLayout({

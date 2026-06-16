@@ -8,20 +8,22 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Soft, premium handmade-jewellery palette.
-        cream: "#FBF7F2",
-        blush: "#FBE9E7",
+        // Lavender & silver palette — soft, dreamy and premium.
+        // (Token names are kept the same so every component updates at once;
+        //  only the color values below change the look.)
+        cream: "#FAF8FD", // page background — soft lilac white
+        blush: "#F0EBFA", // light lavender panels & section backgrounds
         pink: {
-          soft: "#F8D7D2",
-          DEFAULT: "#E8A6A0",
-          deep: "#C9817A",
+          soft: "#DED5F0", // light lavender borders
+          DEFAULT: "#A99AD4", // mid lavender
+          deep: "#5E4F94", // deep lavender — button hover
         },
         rose: {
-          gold: "#B76E79",
-          light: "#E8C2C0",
+          gold: "#7C6BB0", // PRIMARY accent — buttons, logo, highlights
+          light: "#C9BEE6", // soft lavender tint
         },
-        ink: "#3A2E2A",
-        muted: "#8A7A74",
+        ink: "#2D2A3A", // main text — deep plum-grey
+        muted: "#7A7488", // secondary text — silver-grey
       },
       fontFamily: {
         serif: ["var(--font-playfair)", "Georgia", "serif"],

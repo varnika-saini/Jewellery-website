@@ -76,7 +76,7 @@ export default function Footer() {
           <ul className="mt-4 space-y-2 text-sm text-muted">
             <li>
               <a
-                href="https://instagram.com"
+                href="https://instagram.com/fioree_jewellery"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="transition hover:text-rose-gold"

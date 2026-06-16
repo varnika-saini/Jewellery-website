@@ -9,10 +9,10 @@
 import { deflateSync } from "node:zlib";
 import { writeFileSync } from "node:fs";
 
-// Brand colors
-const c1 = [201, 129, 122]; // #C9817A (top-left)
-const c2 = [183, 110, 121]; // #B76E79 (bottom-right)
-const cream = [251, 247, 242]; // #FBF7F2
+// Brand colors (lavender gradient with soft lilac-white "F")
+const c1 = [142, 124, 195]; // #8E7CC3 (top-left)
+const c2 = [94, 79, 148]; // #5E4F94 (bottom-right)
+const cream = [250, 248, 253]; // #FAF8FD
 
 // "F" mark geometry as fractions of the canvas, so it scales to any size and
 // stays inside the central "safe zone" required for Android maskable icons.
