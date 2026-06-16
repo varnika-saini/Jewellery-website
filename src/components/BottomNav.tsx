@@ -36,7 +36,7 @@ export default function BottomNav() {
                   active ? "text-rose-gold" : "text-muted"
                 }`}
               >
-                <Icon active={active} />
+                <Icon />
                 {label}
               </Link>
             </li>
